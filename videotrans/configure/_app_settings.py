@@ -246,7 +246,7 @@ class AppSettings:
             "llm_resegment":False,
             "ultimate_mini":False,
             "gemini_recogn_chunk": 40,
-            "zh_hant_s": True,
+            "zh_hant_s": False,
             "process_max": 0,
             "process_max_gpu": 1,
             "device_name":"auto",

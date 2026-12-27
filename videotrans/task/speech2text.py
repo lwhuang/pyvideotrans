@@ -219,6 +219,9 @@ class SpeechToText(BaseTask):
     def task_done(self):
         if self._exit(): return
         from videotrans.util.help_srt import simple_wrap
+        from videotrans.util.help_zhtw import convert_items
+        # 所有辨識引擎的中文字幕在此統一轉為台灣正體
+        convert_items(self.source_srt_list, self.cfg.detect_language)
         if self.cfg.detect_language and self.cfg.detect_language != 'auto':
             # 处理换行
             maxlen = int(
