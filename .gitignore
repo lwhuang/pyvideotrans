@@ -56,6 +56,8 @@ pretrained_models
 runtime
 
 __pycache__
+.codegraph/
+.worktree/
 .idea
 .pytest_cache
 .mimocode
